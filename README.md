@@ -58,6 +58,7 @@ Visually express any specific needs of a system and disseminate that information
 
 Create detailed charts that…
 
+<img width="2540" height="1308" alt="se 6 class" src="https://github.com/user-attachments/assets/55a5be4d-e9bc-417c-ab89-be1e53db8cac" />
 
 
 # COMMUNICTION DIAGRAM:
@@ -67,6 +68,7 @@ A communication diagram offers the same information as a sequence diagram, but w
 Communication diagrams offer benefits similar to sequence diagrams, but they will offer a better understanding of how components communicate and interact with each other rather than solely emphasizing the sequence of events. They can be a useful reference for businesses, organizations, and engineers who need to visualize and understand the physical communications within a program. Try drawing a sequence diagram to:
 
 
+<img width="2535" height="1327" alt="se 6 com" src="https://github.com/user-attachments/assets/b7ec0efc-e4ff-49c5-a30b-bdcafbffad11" />
 
 
 # PACKAGE DIAGRAM:
@@ -78,6 +80,7 @@ organization of the layered architecture within any UML classifier, such as a so
 A well-designed package diagram provides numerous benefits to those looking to create a visualization of their UML system or project.
 
 
+<img width="2536" height="1338" alt="se 6 pack" src="https://github.com/user-attachments/assets/5888229e-991b-4923-ae40-598f8c0e89ae" />
 
 
 
@@ -96,6 +99,7 @@ Demonstrate the logic of an algorithm.
 
 Describe the steps performed in a UML use case.
 
+<img width="2538" height="1348" alt="se 6 act" src="https://github.com/user-attachments/assets/b94ce6ed-9d6d-4bf6-9f77-44f2c9a75c47" />
 
 
 
@@ -116,6 +120,7 @@ Represent the details of UML use cases.
 Model the logic of a sophisticated procedure, function, or operation. See how objects and components interact with each other to complete a process.
 
 Plan and understand the detailed functionality of an existing or future scenario.
+<img width="2547" height="1329" alt="se 6 seq" src="https://github.com/user-attachments/assets/4d9e4f16-ec9b-4ce1-b570-047cb3112b05" />
 
 
 
